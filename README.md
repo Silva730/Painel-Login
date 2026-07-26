@@ -1,40 +1,59 @@
-# Painel de Login Avançado — Versão 1
+# Advanced Login Panel — Version 1
 
-Este projeto é um painel de login com foco em **segurança básica**, desenvolvido para estudo e aplicação de boas práticas em autenticação de usuários.  
-A versão 1 implementa mecanismos essenciais para proteger o processo de login contra ataques comuns.
+This project is a secure login panel designed to demonstrate fundamental authentication security practices. Version 1 focuses on implementing essential mechanisms to protect the login process against common attacks while maintaining a clean and scalable architecture.
 
-## Objetivo
+## Purpose
 
-Fornecer um sistema de autenticação seguro, organizado e fortemente tipado, servindo como base para evoluções futuras como autenticação em dois fatores, controle de sessões e permissões.
+The goal of this project is to provide a secure, well-structured, and strongly typed authentication system that serves as a foundation for future enhancements such as two-factor authentication, session management, and role-based access control.
 
-## Principais recursos de segurança
+## Security Features
 
-- Proteção contra **força bruta** (controle de tentativas de login)
-- Prevenção contra **SQL Injection** (queries parametrizadas)
-- Validação e tipagem forte em todas as camadas
-- Registro de **logs detalhados** para auditoria e rastreio de eventos
-- Separação clara entre backend e frontend
+* Protection against **brute-force attacks** through login attempt limiting
+* Prevention of **SQL Injection** using parameterized queries
+* Strong input validation and type safety across all layers
+* Detailed authentication and system event logging for auditing
+* Clear separation between frontend and backend
 
-## Tecnologias utilizadas
+## Technologies
 
 ### Backend
-- Node.js  
-- Express  
-- TypeScript (tipagem forte e segurança estrutural)  
-- MariaDB  
-- JSON para comunicação entre cliente e servidor  
+
+* Node.js
+* Express
+* TypeScript
+* MariaDB
+* JSON for client-server communication
 
 ### Frontend
-- HTML  
-- CSS  
 
-### Segurança e controle
-- Logs de autenticação e eventos do sistema
-- Boas práticas de tratamento de erros
-- Estrutura preparada para escalabilidade e melhorias futuras
+* HTML
+* CSS
 
-## Status do projeto
+### Security & Architecture
 
-- Versão: **1.0**
-- Foco: segurança básica no processo de login
-- Projeto em evolução
+* Authentication and system event logging
+* Consistent error handling
+* Modular and scalable project structure
+* Designed for future security enhancements
+
+## Roadmap
+
+Future versions may include:
+
+* Two-Factor Authentication (2FA)
+* Session management
+* Role-Based Access Control (RBAC)
+* Password reset via email
+* JWT authentication
+* Refresh token support
+* Account lockout policies
+* Security headers with Helmet
+* Rate limiting
+* Audit logs
+
+## Project Status
+
+* **Version:** 1.0
+* **Focus:** Basic authentication security
+* **Purpose:** Portfolio / Learning
+* **Status:** Active Development
